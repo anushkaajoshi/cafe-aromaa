@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Aroma</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />">
+</head>
+<body>
+  <header>
+    <div class="logo">Café Aroma</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#form">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-box">
+      <h1>Welcome to Café Aroma</h1>
+      <p>The aroma that awakens your soul with the perfect blend of taste & comfort.</p>
+      <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+        View Menu
+      </button>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <h2 class="section-title">Our Menu</h2>
+    
+    <h3 class="menu-category">Coffee</h3>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="expresso.png" alt="Espresso">
+        <h4>Espresso</h4>
+        <p class="price">₹120</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="cappuccino.jpg" alt="Cappuccino">
+        <h4>Cappuccino</h4>
+        <p class="price">₹150</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="latte.jpg" alt="Latte">
+        <h4>Latte</h4>
+        <p class="price">₹160</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+    </div>
+
+    <h3 class="menu-category">Bakery</h3>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="croissant.png" alt="Croissant">
+        <h4>Butter Croissant</h4>
+        <p class="price">₹80</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="muffin.png" alt="Muffin">
+        <h4>Chocolate Muffin</h4>
+        <p class="price">₹100</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="cheesecake.jpeg" alt="Cheesecake">
+        <h4>Cheesecake</h4>
+        <p class="price">₹180</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+    </div>
+
+    <h3 class="menu-category">Snacks</h3>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="sandwich.png" alt="Sandwich">
+        <h4>Veg Sandwich</h4>
+        <p class="price">₹120</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="pasta.jpeg" alt="Pasta">
+        <h4>White Sauce Pasta</h4>
+        <p class="price">₹200</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+      <div class="menu-card">
+        <img src="fries.jpeg" alt="Fries">
+        <h4>French Fries</h4>
+        <p class="price">₹90</p>
+        <button class="order-btn">Order Now</button>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="contact-container">
+    <form class="contact-form" id="form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="3" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</section>
+<footer>
+    <div class="footer-info">
+       <p>📍MI Road, Jaipur, Rajasthan</p>
+      <p>📞+91 98765 43210</p>
+      <p>✉️info@cafearoma.com</p>
+      <p>🕒Mon - Sun | 9:00 AM - 11:00 PM</p>
+    </div>
+    <div class="social-links">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <p><p>© 2025 Café Aroma. All Rights Reserved.</p></p>
+  </footer>
+  <script>
+    function toggleMenu() {
+      const nav = document.querySelector("nav ul");
+      const burger = document.querySelector(".hamburger");
+      nav.classList.toggle("active");
+      burger.classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
